@@ -2,6 +2,6 @@ Welcome to the r1 wiki!
 
 # Header 1
 ## Header 2
-`for i in set:
+`for i in set:\n
      print(i)`
 [google_link](google.com)
